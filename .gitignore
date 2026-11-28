@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+
+# Never commit game code: decompiled sources or the game's own assemblies
+decompiled/
+*.dll
+
+# Editors and macOS
+.vs/
+.vscode/
+.idea/
+*.user
+.DS_Store
