@@ -4,7 +4,7 @@
     <TargetFramework>net35</TargetFramework>
     <AssemblyName>Overcooked2ControllerPatch</AssemblyName>
     <RootNamespace>Overcooked2ControllerPatch</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <LangVersion>latest</LangVersion>
     <!-- Default Steam library location. Override with: dotnet build -p:GameDir="/path/to/Overcooked! 2" -->
     <GameDir Condition="'$(GameDir)' == ''">$(HOME)/Library/Application Support/Steam/steamapps/common/Overcooked! 2</GameDir>
