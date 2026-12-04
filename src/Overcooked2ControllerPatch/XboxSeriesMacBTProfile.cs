@@ -29,8 +29,10 @@ namespace Overcooked2ControllerPatch
                 Map("Y", InputControlType.Action4, Button4),
                 Map("Left Bumper", InputControlType.LeftBumper, Button6),
                 Map("Right Bumper", InputControlType.RightBumper, Button7),
-                Map("View", InputControlType.View, Button10),
-                Map("Menu", InputControlType.Menu, Button11),
+                // The game binds its own pause/start action to InControl's Start (or Options) and its back
+                // action to Back (StandardActionSet.CreateForJoystick); it never reads Menu or View.
+                Map("View", InputControlType.Back, Button10),
+                Map("Menu", InputControlType.Start, Button11),
                 Map("Left Stick Button", InputControlType.LeftStickButton, Button13),
                 Map("Right Stick Button", InputControlType.RightStickButton, Button14),
             };

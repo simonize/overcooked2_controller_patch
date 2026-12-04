@@ -6,7 +6,7 @@ using InControl;
 
 namespace Overcooked2ControllerPatch
 {
-    [BepInPlugin("simonize.overcooked2.controllerpatch", "Overcooked 2 Controller Patch", "1.0.0")]
+    [BepInPlugin("simonize.overcooked2.controllerpatch", "Overcooked 2 Controller Patch", "1.0.1")]
     public class Plugin : BaseUnityPlugin
     {
         string lastDevices = "";

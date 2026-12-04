@@ -21,7 +21,8 @@ Bluetooth reports itself as `Microsoft Xbox Wireless Controller`. None of the ga
 controller profiles accepts that name, so InControl files the controller as an "Unknown
 Controller", and its buttons are never translated into anything the game listens for.
 
-This plugin adds a controller profile for that name, with a button mapping measured on real hardware.
+This plugin adds a controller profile for that name, with a button mapping measured on real hardware,
+so that everything one player per controller needs works, including pausing with the ≡ button.
 
 ### Tested setup
 
@@ -39,8 +40,8 @@ Other Macs and macOS versions will most likely work too, but haven't been tested
 
 | Works | Doesn't work |
 |---|---|
-| Both sticks, A, B, X, Y, LB, RB, View, Menu, both stick clicks | **LT / RT**: Unity's old Mac input never receives the triggers at all. The game's default controls don't use them. |
-| Several controllers at once, each controlling its own chef | **D-pad**: arrives rotated by 45° and reads as "up" while untouched, so it's left unmapped. |
+| Both sticks, A, B, X, Y, LB, RB, both stick clicks, Menu (≡, pauses the game) and View | **LT / RT**: Unity's old Mac input never receives the triggers at all. With one controller per player you don't need them: chop / throw is X, and the game only uses the triggers when two players share one controller. |
+| Several controllers at once, each controlling its own chef | **D-pad**: arrives rotated by 45° and reads as "up" while untouched, so it's left unmapped. The game only uses it as an alternative to the left stick and to B / Y. |
 | A controller that drops out and reconnects is picked up again within about a second | **Button prompts** show PlayStation-style symbols. When the game asks for "X" / ✕, press **A** (it's the same bottom button). |
 
 In-game controls follow the usual Xbox layout: **A** pick up / drop, **X** chop / throw, **B** dash,
@@ -183,7 +184,7 @@ maps the raw Unity inputs like this:
 |---|---|
 | A / B / X / Y | button 0 / 1 / 3 / 4 |
 | LB / RB | button 6 / 7 |
-| View / Menu | button 10 / 11 |
+| View / Menu | button 10 / 11, sent as InControl's `Back` / `Start`, which is what the game listens for |
 | Left / right stick click | button 13 / 14 |
 | Left stick | analog 0 (right = +), analog 1 (up = −) |
 | Right stick | analog 2 (right = +), analog 3 (up = −) |
